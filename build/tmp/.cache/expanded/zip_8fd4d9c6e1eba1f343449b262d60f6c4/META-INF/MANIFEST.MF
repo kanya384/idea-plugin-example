@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Created-By: Gradle 8.14.1
+Version: 2.0.0
+Build-JVM: 21.0.8 (Homebrew 21.0.8)
+Build-OS: Mac OS X 15.6.1 aarch64
+Build-Plugin: IntelliJ Platform Gradle Plugin
+Build-Plugin-Version: 2.10.4
+Platform-Type: IU
+Platform-Version: 2024.3.6
+Platform-Build: 243.26574.91
+Kotlin-Available: false
+Kotlin-Stdlib-Bundled: false
+Kotlin-Version: null
+
